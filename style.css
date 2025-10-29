@@ -6,7 +6,7 @@
 
 html, body{
   font-family: "Space Grotesk", sans-serif;
-  overflow-x: hidden;
+  /* overflow-x: hidden; */
   margin: 0;
   padding: 0;
 }
@@ -106,17 +106,17 @@ html, body{
 
 
 
-/* @media screen and (max-width: 1400px) {
+@media screen and (max-width: 1400px) {
   .mt2-foto2 {
    display: none; 
   }
 
     .mt2-main {
-   margin-left: 120px; 
+   /* margin-left: 120px;  */
   }
 
   .mt2-right{
-    margin-left: 127px;
+    /* margin-left: 127px; */
   }
 }
 
@@ -145,4 +145,4 @@ position: sticky;
 .mt2-m2{
   margin-left: -190px;
 }
-} */
+}
