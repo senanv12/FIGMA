@@ -1,148 +1,144 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=BBH+Sans+Hegarty&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Georgian:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
-
-
-
-html, body{
-  font-family: "Space Grotesk", sans-serif;
-  /* overflow-x: hidden; */
-  margin: 0;
-  padding: 0;
-}
-
-*{
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
     box-sizing: border-box;
 }
 
-.wrapper{
-    width: 100vh;
+.container {
+    padding: 7vw 9vw 11vw;
+    margin: 0 auto;
 }
 
-.Main-Top2{
-    margin: auto;
-    padding-left: 0px;
-    margin-left: 40px;
+.container-1 {
+    display: flex;
 }
-.mt2-h1{
+
+h1 {
     font-family: "Roboto Slab", serif;
-    font-size: 55px;
+    font-size: 4vw;
     font-weight: bold;
-    margin-bottom: 56px;
-    line-height: 101.4%;
-    
-    
 }
 
-.mt2-top{
-  display: flex;
-  flex-direction: row;
-  margin: auto;
+.text {
+    font-size: 2vw;
+    margin: 5vw 0 3vw;
+    width: 47vw;
+    line-height: 1.5;
 }
 
-.mt2-left p{
-    font-family: "Roboto", sans-serif;
-    font-size: 24px;
-    width: 662px;
-    line-height: 150%;
-  
+.img {
+    margin-left: 12vw;
+    margin-top: 11vw;
 }
 
-.mt2-pe{
-  margin-top: 202px;
-}
-.mt2-left{
-  width: 50%;
-  width: 786px;
-  
+.container-2 {
+    display: flex;
+    margin-top: 7vw;
+    align-items: center;
 }
 
-.mt2-foto1{
-  width: 343px;
-  height: 332px;
+.info {
+    display: flex;
+    align-items: baseline;
 }
 
-.mt2-right{
-  margin-right: 124px;
-  margin-top: 120px;
+.container-2 img {
+    margin-right: 9vw;
+}
+
+.info1 {
+    font-size: 1.5vw;
+    width: 13vw;
+    margin-right: 6vw;
 }
 
 
-.mt2-main{
-  width: 100vw;
-  margin-left: 19px;
-  margin-right: 314px;
-  display: flex;
-  flex-direction: row;
-  gap: 95px;
-  margin-top: 94px;
+@media screen and (min-width: 830px) and (max-width: 1399px) {
 
-}
+    .container {
+        padding: 6.7vw 8.6vw 19.3vw;
+    }
 
-.mt2-foto2{
-  /* margin-left: 124px; */
-  margin-right: 0px;
-}
+    h1 {
+        font-size: 3.8vw;
+    }
 
+    .text {
+        font-size: 1.7vw;
+        margin: 4.1vw 0 3.2vw;
+        width: 45.9vw;
+    }
 
-.mt2-mh{
-    font-family: "Roboto", sans-serif;
-  font-size: 25px;
-  font-weight: bold;
-  margin-bottom: 1px;
-}
+    .image {
+        margin-left: 13.5vw;
+        margin-top: 12.0vw;
+        width: 23.0vw;
+        height: 21.7vw;
+    }
 
+    .container-2 {
+        margin-top: 6.7vw;
+    }
 
-.mt2-mc{
-  width: 200px;
-}
+    .container-2 img {
+        display: none;
+    }
 
-
-.mt2-mc{
-  font-family: "Roboto", sans-serif;
-  font-size: 18px;
-  width: 150px;
-}
-
-
-
-@media screen and (max-width: 1400px) {
-  .mt2-foto2 {
-   display: none; 
-  }
-
-    .mt2-main {
-   /* margin-left: 120px;  */
-  }
-
-  .mt2-right{
-    /* margin-left: 127px; */
-  }
+    .info1 {
+        font-size: 1.3vw;
+        width: 10.4vw;
+        margin-right: 6.6vw;
+    }
 }
 
 
-@media screen and (max-width: 830px){
+@media screen and (min-width: 375px) and (max-width: 829px) {
 
-  .mt2-top{
-  flex-direction: column;
-}
+    .container {
+        padding: 14.93vw 8.8vw 20.27vw;
+    }
 
-.mt2-right{
-  justify-self: center;
-  margin: auto;
-  margin-bottom: 50px;
-}
+    h1 {
+        font-size: 6.93vw;
+    }
 
-  .mt2-main {
- display: grid;
- grid-template-rows: 1fr 1fr;
- grid-template-columns: 1fr 1fr;
- gap: 0px;
-position: sticky;
-  }
+    .text {
+        font-size: 3.2vw;
+        margin: 6.93vw 0 4.27vw;
+        width: 82.13vw;
+    }
 
+    .container-1 {
+        flex-direction: column;
+    }
 
-.mt2-m2{
-  margin-left: -190px;
-}
+    .image {
+        margin-left: 26.67vw;
+        margin-top: 8.53vw;
+        width: 45.33vw;
+        height: 42.67vw;
+    }
+
+    .container-2 {
+        margin-top: 14.93vw;
+    }
+
+    .container-2 img {
+        display: none;
+    }
+
+    .info {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .info1 {
+        font-size: 2.67vw;
+        width: 22.93vw;
+        margin-right: 6.4vw;
+        margin-bottom: 6.4vw;
+    }
 }
